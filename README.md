@@ -55,6 +55,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [jekyll-archives](https://github.com/jekyll/jekyll-archives) – Archive pages by date, tag, or category.
 - [jekyll-paginate-v2](https://github.com/sverrirs/jekyll-paginate-v2) – Advanced pagination plugin.
 - [jekyll-admin](https://github.com/jekyll/jekyll-admin) – Visual editor for your Jekyll content.
+- [jekyll-plandalf](https://github.com/plandalf/jekyll-plandalf) – Add buy buttons, embedded checkouts and countdown timers to Jekyll pages.
 
 ## Deployment
 
